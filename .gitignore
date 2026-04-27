@@ -1,0 +1,7 @@
+.direnv
+build
+.gradle
+out
+project
+.project
+.settings
