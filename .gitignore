@@ -1,7 +1,10 @@
-.direnv
-build
+.direnv/
+build/
 .gradle
-out
+out/
 project
 .project
 .settings
+*.class
+*.classpath
+bin/
